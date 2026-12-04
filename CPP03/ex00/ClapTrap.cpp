@@ -1,5 +1,4 @@
 #include "ClapTrap.hpp"
-#include <climits>
 
 ClapTrap::ClapTrap()
 {
@@ -104,8 +103,6 @@ void ClapTrap::beRepaired(unsigned int amount)
         return;
     }
 
-    if (amount > UINT_MAX - _hitPoints)
-        amount = UINT_MAX - _hitPoints;
 
     _hitPoints += amount;
     _energyPoints--;
