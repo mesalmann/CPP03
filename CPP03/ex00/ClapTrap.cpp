@@ -103,7 +103,6 @@ void ClapTrap::beRepaired(unsigned int amount)
         return;
     }
 
-
     _hitPoints += amount;
     _energyPoints--;
 
